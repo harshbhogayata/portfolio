@@ -77,7 +77,7 @@
   let motionFrame = 0;
   const email = 'work.harsh.bhogayata@gmail.com';
   const projects = {
-    curator:{name:'Curator',description:'A reading app with source context and a library of saved stories.',label:'Explore Curator',url:'https://thecuratorgroup.org/',accent:'#3158ff',signal:'read with more care'},
+    curator:{name:'The Curator',description:'An ad-free news app that names every source.',label:'Explore The Curator',url:'https://thecuratorgroup.org/',accent:'#3158ff',signal:'read with more care'},
     talent:{name:'Morrow',description:'A film and series app for one family’s evenings, with every copy behind one Play button.',label:'Read the Morrow case study',url:'work/morrow.html',accent:'#7358d7',signal:'press play, nothing else'},
     kalakari:{name:'Bokuka',description:'A living ink painting, drawn stroke by stroke in the browser and scored live with Web Audio.',label:'Read the Bokuka case study',url:'work/bokuka.html',accent:'#bd6845',signal:'let the ink find its line'},
     flood:{name:'Flood Archive',description:'Historical flood reports from Vadodara, organized by location on a map.',label:'Explore the Flood Archive',url:'https://vadodara-flood-archive-relief.vercel.app',accent:'#167f8b',signal:'remember where water went'},

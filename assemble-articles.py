@@ -53,15 +53,15 @@ def page(title, content, prefix, home, meta=""):
 
 # Projects in the order the home page shows them. Facts come from each repository and its existing story.
 PROJECTS = [
-    {"slug": "curator", "type": "News app", "count": ("Commits", "114"), "name": "Curator", "tone": "curator",
-     "cover": ("assets/work/curator-phones.webp", "Curator on a phone: the brief, and an article with its sources"),
+    {"slug": "curator", "type": "News app", "count": ("Platforms", "Android, web"), "name": "The Curator", "tone": "curator",
+     "cover": ("assets/work/curator-phones.webp", "The Curator on a phone: the brief, and an article with its sources"),
      "caption": "The phone app: the brief, and an article with its sources under the headline.",
      "standfirst": "A news app that turns many reports of the same story into one calm, sourced article, and never lets the sources fall away.",
-     "byline": ["Harsh Bhogayata", "Apr 2026 — now", "Preparing for launch"],
+     "byline": ["Harsh Bhogayata", "Apr 2026 — now", "Live on Android in India and on the web"],
      "dek": "A news app that keeps every source attached to the story.",
      "stack": [("React Native", "react"), ("Expo", "../expo-logo-type-a"), ("React Router", "reactrouter"), ("Django", "django"),
                ("PostgreSQL", "postgresql"), ("Redis", "redis"), ("Docker", "docker"), ("GitHub Actions", "githubactions")],
-     "links": [("thecuratorgroup.org", "https://thecuratorgroup.org/")]},
+     "links": [("Read The Curator", "https://read.thecuratorgroup.org/")]},
     {"slug": "morrow", "type": "Film and series app", "count": ("Commits", "151"), "name": "Morrow", "tone": "morrow",
      "cover": ("assets/work/morrow-home.webp", "Morrow’s home screen: a featured film with the navigation pill above it"),
      "caption": "Home: the artwork brings the colour, the interface stays out of the way.",
