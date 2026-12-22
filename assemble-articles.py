@@ -61,7 +61,7 @@ PROJECTS = [
      "dek": "A news app that keeps every source attached to the story.",
      "stack": [("React Native", "react"), ("Expo", "../expo-logo-type-a"), ("React Router", "reactrouter"), ("Django", "django"),
                ("PostgreSQL", "postgresql"), ("Redis", "redis"), ("Docker", "docker"), ("GitHub Actions", "githubactions")],
-     "links": [("Read The Curator", "https://read.thecuratorgroup.org/"), ("thecuratorgroup.org", "https://thecuratorgroup.org/")]},
+     "links": [("Read The Curator", "https://read.thecuratorgroup.org/")]},
     {"slug": "morrow", "type": "Film and series app", "count": ("Commits", "151"), "name": "Morrow", "tone": "morrow",
      "cover": ("assets/work/morrow-home.webp", "Morrow’s home screen: a featured film with the navigation pill above it"),
      "caption": "Home: the artwork brings the colour, the interface stays out of the way.",
