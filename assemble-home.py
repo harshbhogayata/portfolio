@@ -12,7 +12,7 @@ PROJECTS = {p["slug"]: p for p in runpy.run_path(str(root / "assemble-articles.p
 SITE = "https://harshbhogayata.vercel.app"
 TITLE = "Harsh Bhogayata — Software Engineer & Founder"
 DESCRIPTION = ("Harsh Bhogayata, software engineer and founder of The Curator Group: full-stack products across web, mobile, TV and backend, "
-               "with case studies of Curator, Morrow, Bokuka and Flood Archive.")
+               "with case studies of The Curator, Morrow, Bokuka and Flood Archive.")
 
 
 def study(slug, kind, **more):
@@ -25,9 +25,9 @@ def study(slug, kind, **more):
 RAIL = [
     ("Products", [
         study("curator", "Reading and saved stories"),
-        {"name": "Curator Teams", "kind": "Morning briefs for teams", "href": "work/curator.html", "meta": "B2B workspace · Part of Curator",
-         "dek": "A separate product inside Curator: morning briefs written for investment teams.",
-         "img": "assets/work/curator-brief-to-reader.poster.webp", "go": "Read the Curator case study"},
+        {"name": "Curator Teams", "kind": "Morning briefs for teams", "href": "work/curator.html", "meta": "B2B workspace · Part of The Curator",
+         "dek": "A separate product inside The Curator: morning briefs written for investment teams.",
+         "img": "assets/work/curator-brief-to-reader.poster.webp", "go": "Read The Curator case study"},
         study("morrow", "Film and series for TV"),
         study("flood", "Vadodara flood history"),
     ]),

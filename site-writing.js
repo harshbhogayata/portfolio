@@ -188,7 +188,7 @@
   const stackRoute = document.getElementById('stack-route');
   if (stack && stackTools.length && stackRoute) {
     const PROJECTS = {
-      curator: ['Curator', 'work/curator.html'],
+      curator: ['The Curator', 'work/curator.html'],
       morrow: ['Morrow', 'work/morrow.html'],
       bokuka: ['Bokuka', 'work/bokuka.html'],
       flood: ['Flood Archive', 'work/flood.html'],
@@ -366,9 +366,9 @@
     { text: '_In _January _2026, I was shipping *Flood *Archive, a map that works offline.', when: 'January 2026', fact: 'study',
       label: 'SHIPPED WITH', tools: [tool('Capacitor', 'capacitor'), tool('Android', 'android'), tool('Vercel', 'vercel')],
       stats: [['Commits', '55'], ['Works', 'Offline']], href: 'work/flood.html', link: 'The Flood Archive story' },
-    { text: '_In _April _2026, I started *Curator, a reading app for iOS and Android.', when: 'April 2026', fact: 'study',
+    { text: '_In _April _2026, I started *The *Curator, an ad-free news app for Android and the web.', when: 'April 2026', fact: 'study',
       label: 'SHIPPED WITH', tools: [tool('React Native', 'react'), tool('Expo', '../expo-logo-type-a'), tool('Django', 'django'), tool('PostgreSQL', 'postgresql'), tool('Redis', 'redis'), tool('Docker', 'docker')],
-      stats: [['Commits', '114'], ['Status', 'Pre-launch']], href: 'work/curator.html', link: 'The Curator story' },
+      stats: [['Runs on', 'Android, web'], ['Status', 'Live']], href: 'work/curator.html', link: 'The Curator story' },
     { text: '_Since _July _2026, I build full-stack products at *Quantaura.', when: 'July 2026 to now', fact: 'work',
       label: 'PRACTICE', chips: ['Product', 'Web + mobile', 'Backend', 'Delivery'], stats: [['Day', dayAt], ['Since', 'Jul 2026']], href: '#work', link: NEXT },
   ];
